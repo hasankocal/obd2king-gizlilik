@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OBD2 King · Gizlilik politikası</title>
+  <style>
+    :root { --bg: #ffffff; --text: #111820; --muted: #4a5666; --accent: #0e7490; --line: #e3e8ee; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0b0f14; --text: #e8eef4; --muted: #a3aebb; --accent: #22d3ee; --line: #232d3a; }
+    }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+    h1 { font-size: 28px; margin: 0 0 4px; }
+    .meta { color: var(--muted); margin: 0 0 24px; }
+    section { border-top: 1px solid var(--line); padding: 8px 0 4px; }
+    h2 { font-size: 18px; margin: 16px 0 8px; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    a { color: var(--accent); }
+    mark { background: #fde68a; color: #111; padding: 0 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>OBD2 King gizlilik politikası</h1>
+    <p class="meta">Son güncelleme: 17 Aralık 2026</p>
+    <section>
+      <h2>Kısaca</h2>
+      <p>OBD2 King hesap açmanı istemez ve reklam içermez. Aracından okunan veriler ve uygulamaya girdiğin bilgiler telefonunda kalır; geliştiriciye gönderilmez.</p>
+      <p>Telefondan çıkan veriler şunlardır: açılışta yapılan güncelleme kontrolü (araç verisi içermez) ve kendin açarsan ABRP canlı veri gönderimi. Ayrıntılar aşağıda.</p>
+    </section>
+    <section>
+      <h2>Telefonunda saklanan bilgiler</h2>
+      <p>Ayarlar; garajdaki araçlar (ad, yakıt türü, motor hacmi, yakıt fiyatı ve istersen şasi numarası); yolculuk özetleri (mesafe, süre, tüketim); CSV veri kayıtları ve kendi tanımladığın özel sensörler.</p>
+      <p>Bunlar uygulamanın telefondaki kendi alanında durur ve geliştiriciye gönderilmez. Telefonunun kendi yedekleme özelliği açıksa (örneğin Google hesabına otomatik yedek), telefon bu verileri senin hesabına yedekleyebilir.</p>
+    </section>
+    <section>
+      <h2>Araçtan okunan veriler</h2>
+      <p>Canlı sensör değerleri, arıza kodları, şasi numarası (VIN), muayene hazırlık durumu ve beyin (ECU) bilgileri OBD adaptörü üzerinden okunur. Telefonda işlenir, ekranda gösterilir ve sadece sen kaydet dersen saklanır.</p>
+    </section>
+    <section>
+      <h2>İzinler ve neden gerektiği</h2>
+      <p>Bluetooth / Yakındaki cihazlar: OBD adaptörünü bulmak ve ona bağlanmak için. Bu izin konumunu bulmak için kullanılmaz.</p>
+      <p>Konum (isteğe bağlı): Sadece ayarlardan GPS açıksa ve uygulama ekrandayken, GPS hızını ve rakımı göstermek için. Enlem ve boylam kaydedilmez, hiçbir yere gönderilmez.</p>
+      <p>Yerel ağ: Wi-Fi adaptörlerle doğrudan bağlantı kurmak için. Bu bağlantı internete çıkmaz.</p>
+    </section>
+    <section>
+      <h2>İnternete giden veri: uygulama güncellemeleri</h2>
+      <p>Uygulama her açılışta, yeni bir düzeltme olup olmadığını öğrenmek için Expo'nun (uygulamanın güncelleme hizmeti) sunucusuna şifreli bir istek gönderir. İstekte şunlar bulunur: bu kurulum için telefonda rastgele üretilen bir kimlik (telefonun donanım veya hesap kimliğinden türetilmez), uygulama ve güncelleme sürümü, işletim sistemi türü ve her internet isteğinde olduğu gibi IP adresin. Uygulama bir önceki açılışta bir güncelleme yüzünden açılamadıysa, o hatanın kısa teknik metni de bir kez gönderilir.</p>
+      <p>Araç verisi, şasi numarası, konum, ad, e-posta veya hesap bilgisi gönderilmez. Expo bu bilgileri hizmet sağlayıcı olarak işler: güncellemeyi doğru telefona ulaştırmak ve bir güncellemenin kaç kurulumda çalıştığını saymak için. Rastgele kimlik, uygulama verileri silinince veya uygulama yeniden kurulunca değişir.</p>
+    </section>
+    <section>
+      <h2>İnternete giden veri: ABRP</h2>
+      <p>Elektrikli araç ayarlarında ABRP gönderimini açar ve kendi ABRP anahtarını girersen, adaptöre bağlıyken 10 saniyede bir şu veriler A Better Routeplanner (Iternio) sunucularına şifreli bağlantıyla gider: şarj yüzdesi, hız, güç, batarya gerilimi ve akımı, şarj durumu, batarya ve dış sıcaklık, batarya sağlığı ve ABRP anahtarın. Konum gönderilmez.</p>
+      <p>Bu veriler Iternio'nun kendi gizlilik politikasına tabidir. Ayarı kapattığın anda gönderim durur. Bu ayar varsayılan olarak kapalıdır.</p>
+    </section>
+    <section>
+      <h2>Paylaşma ve yedek</h2>
+      <p>Veri kaydını, yedek dosyasını veya adaptör kaydını sadece sen &quot;Paylaş&quot; dediğinde ve senin seçtiğin uygulamaya gönderilir. Uygulama bu dosyaları kendiliğinden paylaşmaz.</p>
+    </section>
+    <section>
+      <h2>Verilerini silme</h2>
+      <p>Araçları, yolculukları ve kayıtları uygulama içinden tek tek silebilirsin. Uygulamayı kaldırmak telefondaki tüm verileri siler; telefonun kendi yedeğini hesabının yedekleme ayarlarından silebilirsin. Geliştiricinin kendi sunucusu yoktur. Güncelleme kontrolü kayıtlarının (ve açıksa çökme raporlarının) silinmesini istersen aşağıdaki iletişim adresine yazabilirsin.</p>
+    </section>
+    <section>
+      <h2>Çocuklar</h2>
+      <p>Uygulama çocuklara yönelik değildir ve bilerek çocuklardan veri toplamaz.</p>
+    </section>
+    <section>
+      <h2>Değişiklikler</h2>
+      <p>Uygulamanın veri kullanımı değişirse bu metin güncellenir ve üstteki tarih değişir. Önemli bir değişiklik olursa uygulama içinde ayrıca duyurulur.</p>
+    </section>
+    <section>
+      <h2>İletişim</h2>
+      <p>Sorun ve sorular için: <a href="mailto:hasannkocal@gmail.com">hasannkocal@gmail.com</a></p>
+    </section>
+  </main>
+</body>
+</html>
