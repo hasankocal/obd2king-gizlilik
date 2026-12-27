@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OBD2 King · Destek</title>
+  <style>
+    :root { --bg: #ffffff; --text: #111820; --muted: #4a5666; --accent: #0e7490; --line: #e3e8ee; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0b0f14; --text: #e8eef4; --muted: #a3aebb; --accent: #22d3ee; --line: #232d3a; }
+    }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+    h1 { font-size: 28px; margin: 0 0 4px; }
+    .meta { color: var(--muted); margin: 0 0 24px; }
+    section { border-top: 1px solid var(--line); padding: 8px 0 4px; }
+    h2 { font-size: 18px; margin: 16px 0 8px; }
+    p, li { color: var(--muted); }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    li { margin: 0 0 8px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>OBD2 King destek</h1>
+    <p class="meta">Son güncelleme: 27 Aralık 2026 · <a href="../">Gizlilik politikası</a></p>
+    <p>OBD2 King, ELM327 uyumlu bir adaptörle aracın standart OBD2 verilerini okur: arıza kodları, canlı sensör verileri ve yakıt tüketimi. Hesap gerekmez, reklam yoktur.</p>
+    <section>
+      <h2>Neye ihtiyacın var</h2>
+      <ul>
+        <li>OBD2 soketi olan bir araç. Avrupa'da benzinlilerde genellikle 2001, dizellerde 2004 ve sonrası; ABD'de 1996 ve sonrası.</li>
+        <li>ELM327 uyumlu bir OBD2 adaptör (ayrıca satın alınır).</li>
+        <li>iPhone: kutusunda &quot;BLE&quot; ya da &quot;Bluetooth 4.0&quot; yazan bir adaptör veya Wi-Fi adaptör. Klasik Bluetooth adaptörler iPhone'da çalışmaz.</li>
+        <li>Android: klasik Bluetooth, BLE veya Wi-Fi adaptör.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Nasıl bağlanırım</h2>
+      <ul>
+        <li>Adaptörü aracın OBD2 soketine tak (genellikle direksiyonun altında). Kontağı aç ya da motoru çalıştır.</li>
+        <li>Bluetooth LE: uygulamada bağlantı ekranında &quot;Bluetooth LE&quot;yi seç, taramada çıkan adaptöre dokun. Telefon ayarlarından eşleştirme gerekmez.</li>
+        <li>Klasik Bluetooth (yalnızca Android): önce telefonun Bluetooth ayarlarından adaptörü eşleştir (PIN genellikle 1234), sonra uygulamada listeden seç.</li>
+        <li>Wi-Fi: önce telefonun Wi-Fi ayarlarından adaptörün ağına bağlan (örneğin &quot;WiFi_OBDII&quot;), sonra uygulamada &quot;Wi-Fi&quot; → &quot;Bağlan&quot;. Varsayılan adres 192.168.0.10:35000. iPhone &quot;yerel ağ&quot; izni sorarsa &quot;İzin Ver&quot; de.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Sık karşılaşılan sorunlar</h2>
+      <ul>
+        <li>Adaptör listede çıkmıyor: kontağın açık ve adaptörün ışığının yanık olduğunu kontrol et. Adaptöre başka bir uygulama bağlıysa o uygulamayı kapat. iPhone'da klasik Bluetooth adaptörler hiç görünmez.</li>
+        <li>Bağlanıyor ama veri gelmiyor: kontağı kapatıp aç ve yeniden bağlan. Bazı çok ucuz adaptörler tüm komutları desteklemez; Araç sekmesindeki adaptör bilgilerine bak.</li>
+        <li>Bazı göstergeler boş: her araç her değeri vermez. Aracın desteklemediği değerler boş kalır.</li>
+        <li>ABS, hava yastığı gibi sistemlerin arızaları görünmüyor: uygulama standart OBD2 verilerini (motor ve emisyon sistemi) okur. Diğer beyinler ve üreticiye özel kodlama desteklenmez.</li>
+        <li>Arıza kodunu sildim, geri geldi: kodu silmek arızayı gidermez; sorun sürüyorsa kod yeniden gelir. Silmek, aracın muayene hazırlık testlerini de sıfırlar.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Güvenlik</h2>
+      <ul>
+        <li>Sürüş sırasında telefonu kullanma; değerleri yolcu izlesin.</li>
+        <li>Uygulama araca zarar verebilecek komutları engeller; terminaldeki riskli komutlar onay ister.</li>
+        <li>Gösterilen bilgiler yardımcı amaçlıdır; bir ustanın teşhisinin yerini tutmaz.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>İletişim</h2>
+      <ul>
+        <li>E-posta: <a href="mailto:hasannkocal@gmail.com">hasannkocal@gmail.com</a></li>
+        <li>Yazarken şunları ekle: telefonunun modeli, adaptörün türü (BLE, Wi-Fi ya da klasik Bluetooth), aracın marka, model ve yılı, ne olduğunu kısaca.</li>
+        <li>Bağlantı sorunlarında: Araç → &quot;Adaptör kaydı&quot; → &quot;Kaydı paylaş&quot; ile kaydı e-postaya ekle. Kayıt, adaptörle yapılan yazışmayı içerir; aracın şasi numarası (VIN) da bulunabilir. Göndermeden önce bakabilirsin.</li>
+      </ul>
+    </section>
+    <section lang="en">
+      <h2>English</h2>
+      <p>OBD2 King reads standard OBD2 data (trouble codes, live sensor data, fuel use) through an ELM327-compatible adapter. On iPhone you need a BLE (Bluetooth 4.0) or Wi-Fi adapter; classic Bluetooth adapters work on Android only. For help, email <a href="mailto:hasannkocal@gmail.com">hasannkocal@gmail.com</a> with your phone model, adapter type and vehicle (make, model, year).</p>
+    </section>
+  </main>
+</body>
+</html>
